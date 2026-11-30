@@ -1,0 +1,255 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Sheng Cheng</title>
+    <meta name="author" content="Sheng Cheng">
+    <meta name="description" content="Sheng Cheng, Applied Scientist at Amazon AGI: multimodal foundation models, world models and embodied AI.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="stylesheet.css">
+  </head>
+
+  <body>
+    <div class="container">
+
+      <header class="header">
+        <p class="name">Sheng Cheng</p>
+        <p class="intro">
+          I am a researcher at Amazon AGI, working on large-scale multimodal understanding and generation models.
+          I received my Ph.D. in Computer Science from Arizona State University in 2025, advised by
+          <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a>.
+          Before that, I received my M.Eng. in Electrical and Computer Engineering from the University of Illinois Urbana-Champaign, working with
+          <a href="https://ruoyus.github.io/">Ruoyu Sun</a>, and my B.S. from Huazhong University of Science and Technology.
+        </p>
+        <p class="links">
+          <a href="mailto:chengsheng0210@gmail.com">Email</a> /
+          <a href="https://scholar.google.com/citations?user=TWAwdYsAAAAJ&hl=en">Scholar</a> /
+          <a href="https://github.com/shengcheng/">GitHub</a> /
+          <a href="https://www.linkedin.com/in/sheng-cheng-661826118/">LinkedIn</a> /
+          <a href="https://twitter.com/chengshengcs">Twitter</a>
+        </p>
+      </header>
+
+      <section class="section">
+        <h2>Research</h2>
+        <p>
+          My research focuses on <a href="#multimodal">multimodal foundation models for understanding and generation</a>, and on <a href="#world-models">world models for embodied AI</a>.
+          Previously, I worked on <a href="#earlier-work">vision generalization &amp; robustness and AI for science</a>.
+        </p>
+      </section>
+
+      <section class="section publications">
+        <h2>Selected Publications</h2>
+        <p class="pub-note">* equal contribution &middot; Full list on <a href="https://scholar.google.com/citations?user=TWAwdYsAAAAJ&hl=en">Google Scholar</a></p>
+
+        <details class="pub-group" id="world-models" open>
+          <summary><span class="group-title">World Models &amp; Embodied AI</span></summary>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/locowam.webp" srcset="images/web/locowam.webp 520w, images/web/locowam@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="LoCo-WAM" width="520" height="358" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://arxiv.org/abs/2611.26853" class="papertitle">LoCo-WAM: Test-Time Training as Long Context for World-Action Models</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://deqiankong.github.io/">Deqian Kong</a></p>
+              <p class="meta"><span class="venue">arXiv 2026</span> <a href="https://arxiv.org/abs/2611.26853">arXiv</a></p>
+              <p class="desc">Uses test-time training as long context for world-action models, updating a low-rank adapter on newly observed frames so past observations keep shaping later actions.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/learningtoplan.webp" srcset="images/web/learningtoplan.webp 520w, images/web/learningtoplan@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Learning to Plan" width="520" height="147" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://arxiv.org/abs/2609.38383" class="papertitle">Learning to Plan from Random Exploration</a>
+              <p class="authors"><a href="https://deqiankong.github.io/">Deqian Kong*</a>, <a href="https://www.guangyan.me/">Guangyan Sun*</a>, <strong>Sheng Cheng*</strong>, <a href="https://siruixie.com/">Sirui Xie</a>, <a href="https://bpucla.github.io/">Bo Pang</a>, <a href="http://www.stat.ucla.edu/~jxie/">Jianwen Xie</a>, <a href="https://www.tonytgeng.com/">Tony Geng</a>, <a href="https://caiwending.github.io/">Caiwen Ding</a>, <a href="http://www.stat.ucla.edu/~ywu/">Ying Nian Wu</a></p>
+              <p class="meta"><span class="venue">arXiv 2026</span> <a href="https://arxiv.org/abs/2609.38383">arXiv</a> <a class="hl-link" href="https://deqiankong.github.io/writing/cognitive-maps-2-learning-from-experience/">Blog post</a></p>
+              <p class="desc">Learns horizon-conditioned temporal relations from reward-free random exploration with an energy-based model, and plans long-range paths by querying them without policy-improvement training.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/unidrivewm.webp" srcset="images/web/unidrivewm.webp 520w, images/web/unidrivewm@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="UniDrive-WM" width="520" height="166" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://arxiv.org/abs/2601.04453" class="papertitle">UniDrive-WM: Unified Understanding, Planning and Generation World Model for Autonomous Driving</a>
+              <p class="authors"><a href="https://steven-xiong.github.io/">Zhexiao Xiong</a>, <a href="https://scholar.google.com/citations?user=2A79H_UAAAAJ&hl=en">Xin Ye</a>, <a href="https://byaman14.github.io/">Burhan Yaman</a>, <strong>Sheng Cheng</strong>, <a href="https://yiren-lu.com/">Yiren Lu</a>, <a href="https://scholar.google.com/citations?user=vNwd2SoAAAAJ&hl=en">Jingru Luo</a>, <a href="https://engineering.washu.edu/faculty/Nathan-Jacobs.html">Nathan Jacobs</a>, <a href="https://www.liu-ren.com/">Liu Ren</a></p>
+              <p class="meta"><span class="venue">ECCV 2026</span> <a href="https://arxiv.org/abs/2601.04453">arXiv</a></p>
+              <p class="desc">Unifies driving-scene understanding, trajectory planning and trajectory-conditioned future-frame generation in a single VLM-based world model.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/bevdiffuser.webp" srcset="images/web/bevdiffuser.webp 520w, images/web/bevdiffuser@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="BEVDiffuser" width="520" height="228" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Ye_BEVDiffuser_Plug-and-Play_Diffusion_Model_for_BEV_Denoising_with_Ground-Truth_Guidance_CVPR_2025_paper.pdf" class="papertitle">BEVDiffuser: Plug-and-Play Diffusion Model for BEV Denoising with Ground-Truth Guidance</a>
+              <p class="authors"><a href="https://scholar.google.com/citations?user=2A79H_UAAAAJ&hl=en">Xin Ye</a>, <a href="https://byaman14.github.io/">Burhaneddin Yaman</a>, <strong>Sheng Cheng</strong>, <a href="https://scholar.google.com/citations?user=BLZoldYAAAAJ&hl=en">Feng Tao</a>, <a href="https://scholar.google.com/citations?user=3bMs6-0AAAAJ&hl=en">Abhirup Mallik</a>, <a href="https://www.liu-ren.com/">Liu Ren</a></p>
+              <p class="meta"><span class="venue">CVPR 2025</span> <a href="https://xin-ye-1.github.io/BEVDiffuser/">Project Page</a> / <a href="https://arxiv.org/abs/2502.19694">arXiv</a> / <a href="https://github.com/Xin-Ye-1/BEVDiffuser">Code</a></p>
+              <p class="desc">A plug-and-play diffusion model that denoises BEV feature maps under ground-truth layout guidance during training, enhancing existing BEV models without architectural changes.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/ODELEBM.webp" srcset="images/web/ODELEBM.webp 520w, images/web/ODELEBM@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Latent Space Energy-based Neural ODEs" width="520" height="276" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://openreview.net/forum?id=hCxtlfvL22" class="papertitle">Latent Space Energy-based Neural ODEs</a>
+              <p class="authors"><strong>Sheng Cheng*</strong>, <a href="https://deqiankong.github.io/">Deqian Kong*</a>, <a href="http://www.stat.ucla.edu/~jxie/">Jianwen Xie</a>, <a href="https://klee44.github.io/">Kookjin Lee</a>, <a href="http://www.stat.ucla.edu/~ywu/">Ying Nian Wu‡</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang‡</a></p>
+              <p class="meta"><span class="venue">TMLR 2025</span> <a href="https://www.arxiv.org/abs/2409.03845">arXiv</a></p>
+              <p class="desc">Models continuous-time sequences with neural-ODE latent dynamics under an energy-based prior, disentangling dynamic and static factors and training by MLE with MCMC instead of an inference network.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/dy_obj.webp" srcset="images/web/dy_obj.webp 520w, images/web/dy_obj@2x.webp 810w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Self-supervised Learning to Discover Physical Objects and Predict Their Interactions from Raw Videos" width="520" height="221" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://openreview.net/forum?id=Y7et3Ow02l" class="papertitle">Self-supervised Learning to Discover Physical Objects and Predict Their Interactions from Raw Videos</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a>, <a href="https://sites.google.com/view/complexmateriallab/home?authuser=0">Yang Jiao</a>, <a href="http://public.asu.edu/~yren32">Yi Ren</a></p>
+              <p class="meta"><span class="venue">NeurIPS 2023 Workshop (AI for Science)</span> <a href="https://openreview.net/forum?id=Y7et3Ow02l">OpenReview</a></p>
+              <p class="desc">Jointly learns object discovery and dynamics prediction from raw videos without supervision.</p>
+            </div>
+          </div>
+        </details>
+        <details class="pub-group" id="multimodal" open>
+          <summary><span class="group-title">Multimodal Understanding &amp; Generation</span></summary>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/unitlevel.webp" srcset="images/web/unitlevel.webp 520w, images/web/unitlevel@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Unit-Level Credit Assignment" width="520" height="148" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <span class="papertitle">Unit-Level Credit Assignment for Multi-Teacher On-Policy Distillation in Multi-Task Visual Grounding</span>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://davidemodolo.wordpress.com/">Davide Modolo</a></p>
+              <p class="desc">Multi-teacher on-policy distillation for multi-task visual grounding, supervising the reasoning with the teacher only and giving each answer unit, such as each frame's box, its own reward advantage.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/taskaware.webp" srcset="images/web/taskaware.webp 520w, images/web/taskaware@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Task-Aware VG" width="520" height="243" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://arxiv.org/abs/2611.36409" class="papertitle">Task-Aware Reasoning for Unified Multi-Task Visual Grounding</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://whwu95.github.io/">Wenhao Wu</a>, <a href="https://bolinlai.github.io/">Bolin Lai</a>, <a href="https://xfgao.github.io/">Xiaofeng Gao</a>, <a href="https://davidemodolo.wordpress.com/">Davide Modolo</a></p>
+              <p class="meta"><span class="venue">WACV 2027</span></p>
+              <p class="desc">Unified RL for multi-task image and video grounding in one MLLM, with shared advantage normalization across grounding tasks and a generated task declaration before reasoning.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/score.webp" srcset="images/web/score.webp 520w, images/web/score@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Precision or Recall? An Analysis of Image Captions for Training Text-to-Image Generation Model" width="520" height="384" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://aclanthology.org/2024.findings-emnlp.211/" class="papertitle">Precision or Recall? An Analysis of Image Captions for Training Text-to-Image Generation Model</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://maitreyapatel.com/">Maitreya Patel</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">EMNLP 2024 (Findings)</span> <a href="https://arxiv.org/abs/2411.05079">arXiv</a> / <a href="https://github.com/shengcheng/Captions4T2I">Code</a></p>
+              <p class="desc">Analyzes how caption precision and recall affect text–image alignment when training text-to-image models, and trains with LVLM-generated synthetic captions.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/triplet.webp" srcset="images/web/triplet.webp 520w, images/web/triplet@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="TripletCLIP" width="520" height="299" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://tripletclip.github.io/" class="papertitle">TripletCLIP: Improving Compositional Reasoning of CLIP via Synthetic Vision-Language Negatives</a>
+              <p class="authors"><a href="https://maitreyapatel.com/">Maitreya Patel</a>, <a href="https://www.linkedin.com/in/abhiram-kusumba-a077b8174/">Abhiram Kusumba</a>, <strong>Sheng Cheng</strong>, <a href="https://www.changhoonkim.com/">Changhoon Kim</a>, <a href="https://www.tejasgokhale.com/">Tejas Gokhale</a>, <a href="https://www.public.asu.edu/~cbaral/">Chitta Baral</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">NeurIPS 2024</span> <a href="https://tripletclip.github.io/">Project Page</a> / <a href="https://arxiv.org/abs/2411.02545">arXiv</a> / <a href="https://github.com/tripletclip/TripletCLIP">Code</a></p>
+              <p class="desc">Improves CLIP's compositional reasoning with contrastive pre-training on LLM-generated hard-negative captions and their synthesized negative images.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/eclipse_teaser.webp" srcset="images/web/eclipse_teaser.webp 520w, images/web/eclipse_teaser@2x.webp 1040w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="ECLIPSE" width="520" height="299" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://eclipse-t2i.vercel.app/" class="papertitle">ECLIPSE: A Resource-Efficient Text-to-Image Prior for Image Generations</a>
+              <p class="authors"><a href="https://maitreyapatel.com/">Maitreya Patel</a>, <a href="https://www.changhoonkim.com/">Changhoon Kim</a>, <strong>Sheng Cheng</strong>, <a href="https://www.public.asu.edu/~cbaral/">Chitta Baral</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">CVPR 2024</span> <a href="https://eclipse-t2i.vercel.app/">Project Page</a> / <a href="https://huggingface.co/spaces/ECLIPSE-Community/ECLIPSE-Kandinsky-v2.2">Demo</a> / <a href="https://arxiv.org/abs/2312.04655">arXiv</a> / <a href="https://github.com/eclipse-t2i/eclipse-inference">Code</a> / Media coverage ( <a href="https://x.com/_akhaliq/status/1734036192817971630?s=61&t=3KlNMV5Ioc9Fy-B0z6w57A">Twitter of AK</a>, <a href="https://www.marktechpost.com/2023/12/13/this-ai-research-from-arizona-state-university-unveil-eclipse-a-novel-contrastive-learning-strategy-to-improve-the-text-to-image-non-diffusion-prior/">MarkTechPost</a>, <a href="https://multiplatform.ai/eclipse-a-game-changer-in-text-to-image-generation-unveiled-by-arizona-state-university/">MultiPlatformAI</a>, <a href="https://m.youtube.com/watch?v=jjcMmIGottQ">Video discussion</a>, <a href="https://paperbrief.net/posts/155/">Paper Digest</a>)</p>
+              <p class="desc">A contrastive method that distills pre-trained CLIP into a parameter- and data-efficient text-to-image prior for unCLIP models.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/WOUAF1.webp" srcset="images/web/WOUAF1.webp 482w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="WOUAF" width="482" height="462" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://wouaf.vercel.app/" class="papertitle">WOUAF: Weight Modulation for User Attribution and Fingerprinting in Text-to-Image Diffusion Models</a>
+              <p class="authors"><a href="https://www.changhoonkim.com/">Changhoon Kim</a>, <a href="https://sites.google.com/view/kylemin">Kyle Min</a>, <a href="https://maitreyapatel.com/">Maitreya Patel</a>, <strong>Sheng Cheng</strong>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">CVPR 2024</span> <a href="https://wouaf.vercel.app/">Project Page</a> / <a href="https://huggingface.co/spaces/wouaf/WOUAF-Text-to-Image">Demo</a> / <a href="https://arxiv.org/abs/2306.04744">arXiv</a></p>
+              <p class="desc">Modulates the weights of text-to-image diffusion models with user-specific fingerprints, so generated images can be attributed to the user who made them.</p>
+            </div>
+          </div>
+        </details>
+        <details class="pub-group" id="earlier-work" open>
+          <summary><span class="group-title">Earlier Work: Robustness &amp; AI for Science</span></summary>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/ABA1.webp" srcset="images/web/ABA1.webp 520w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Adversarial Bayesian Augmentation for Single-Source Domain Generalization" width="520" height="285" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Cheng_Adversarial_Bayesian_Augmentation_for_Single-Source_Domain_Generalization_ICCV_2023_paper.pdf" class="papertitle">Adversarial Bayesian Augmentation for Single-Source Domain Generalization</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://www.tejasgokhale.com/">Tejas Gokhale</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">ICCV 2023</span> <a href="https://arxiv.org/abs/2307.09520">arXiv</a> / <a href="https://github.com/shengcheng/ABA">Code</a></p>
+              <p class="desc">Learns diverse image augmentations with adversarial learning and Bayesian neural networks for single-source domain generalization.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/SSRGNN_gen.webp" srcset="images/web/SSRGNN_gen.webp 520w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="SSR-GNNs" width="520" height="405" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://openaccess.thecvf.com/content/CVPR2022W/SketchDL/papers/Cheng_SSR-GNNs_Stroke-Based_Sketch_Representation_With_Graph_Neural_Networks_CVPRW_2022_paper.pdf" class="papertitle">SSR-GNNs: Stroke-based Sketch Representation with Graph Neural Networks</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="http://public.asu.edu/~yren32">Yi Ren</a>, <a href="https://yezhouyang.engineering.asu.edu/">Yezhou Yang</a></p>
+              <p class="meta"><span class="venue">CVPR 2022 Workshop (SketchDL)</span> <a href="https://arxiv.org/abs/2204.13153">arXiv</a> / <a href="https://github.com/shengcheng/SSR-GNNs">Code</a></p>
+              <p class="desc">Stroke-based sketch representation with graph neural networks, invariant to rotation and translation by design.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/material.webp" srcset="images/web/material.webp 520w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Data-Driven Learning of 3-Point Correlation Functions as Microstructure Representations" width="520" height="311" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://www.sciencedirect.com/science/article/abs/pii/S1359645422001872" class="papertitle">Data-Driven Learning of 3-Point Correlation Functions as Microstructure Representations</a>
+              <p class="authors"><strong>Sheng Cheng</strong>, <a href="https://sites.google.com/view/complexmateriallab/home?authuser=0">Yang Jiao</a>, <a href="http://public.asu.edu/~yren32">Yi Ren</a></p>
+              <p class="meta"><span class="venue">Acta Materialia 2022</span> <a href="https://arxiv.org/abs/2109.02255">arXiv</a> / <a href="https://github.com/shengcheng/Material_Reconstruction_Correlation">Code</a></p>
+              <p class="desc">Learns a compact set of 3-point correlation functions as microstructure representations, for microstructure reconstruction from a single sample and property prediction.</p>
+            </div>
+          </div>
+          <div class="publication">
+            <div class="pub-img"><img src="images/web/robust_bayesian.webp" srcset="images/web/robust_bayesian.webp 520w" sizes="(max-width: 600px) calc(100vw - 32px), 260px" alt="Evaluating the Robustness of Bayesian Neural Networks Against Different Types of Attacks" width="520" height="341" loading="lazy" decoding="async"></div>
+            <div class="pub-body">
+              <a href="https://aisecure-workshop.github.io/amlcvpr2021/cr/12.pdf" class="papertitle">Evaluating the Robustness of Bayesian Neural Networks Against Different Types of Attacks</a>
+              <p class="authors"><a href="https://www.linkedin.com/in/yutianpang/">Yutian Pang</a>, <strong>Sheng Cheng</strong>, <a href="https://www.linkedin.com/in/jueming-hu/">Jueming Hu</a>, <a href="http://yongming.faculty.asu.edu/">Yongming Liu</a></p>
+              <p class="meta"><span class="venue">CVPR 2021 Workshop (AML-CV)</span> <a href="https://arxiv.org/abs/2106.09223">arXiv</a></p>
+              <p class="desc">Evaluates the adversarial robustness of Bayesian neural networks against different attack types in image classification.</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section class="section">
+        <h2>Experience</h2>
+        <ul class="exp">
+          <li>
+            <div class="exp-row"><span><strong>Amazon AGI</strong>, Applied Scientist</span><span class="date">Feb 2025&ndash;Present</span></div>
+            <div class="exp-desc">Multimodal understanding and generation at scale</div>
+          </li>
+          <li>
+            <div class="exp-row"><span><strong>Amazon AWS</strong>, Applied Research Intern</span><span class="date">Aug&ndash;Dec 2024</span></div>
+            <div class="exp-desc">Hallucination in multimodal LLMs</div>
+          </li>
+          <li>
+            <div class="exp-row"><span><strong>Bosch Center for Artificial Intelligence</strong>, Research Intern</span><span class="date">May&ndash;Aug 2024</span></div>
+            <div class="exp-desc">Controllable driving-scene video generation; BEV perception</div>
+          </li>
+          <li>
+            <div class="exp-row"><span><strong>Amazon Alexa</strong>, Applied Research Intern</span><span class="date">May&ndash;Aug 2023</span></div>
+            <div class="exp-desc">Open-vocabulary segmentation without mask annotations</div>
+          </li>
+          <li>
+            <div class="exp-row"><span><strong>UltruFit.ai</strong>, Software Engineer</span><span class="date">May&ndash;Aug 2022</span></div>
+            <div class="exp-desc">Real-time camera-based exercise scoring</div>
+          </li>
+          <li>
+            <div class="exp-row"><span><strong>Hikvision Research</strong>, Research Intern</span><span class="date">Feb&ndash;May 2019</span></div>
+            <div class="exp-desc">Quality metrics for image super-resolution</div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Service &amp; Honors</h2>
+        <ul class="plain">
+          <li>Reviewer: CVPR, NeurIPS, ICLR, TPAMI, TIP, TNNLS</li>
+          <li>CVPR 2024 Doctoral Consortium</li>
+          <li>ASU Graduate College Travel Award (NeurIPS 2023, CVPR 2024)</li>
+          <li>Organizer of the ASU <a href="https://frontier-topics-in-genai-seminar.vercel.app/">Frontier Topics in GenAI Seminar</a></li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p>Website template adapted from <a href="https://github.com/jonbarron/jonbarron_website">Jon Barron's source code</a>.</p>
+      </footer>
+
+    </div>
+    <script>
+      // Unfold a publication group when a link points to it
+      function openFromHash() {
+        var el = location.hash && document.getElementById(location.hash.slice(1));
+        if (el && el.tagName === 'DETAILS') el.open = true;
+      }
+      window.addEventListener('hashchange', openFromHash);
+      openFromHash();
+    </script>
+  </body>
+</html>

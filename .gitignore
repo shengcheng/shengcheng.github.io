@@ -1,0 +1,3 @@
+# Files the Claude desktop app saves here; never publish them
+Claude outputs/
+.DS_Store
